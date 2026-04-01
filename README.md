@@ -20,6 +20,23 @@ _A project template with a ready-to-use structure._
 - **Development Friendly**\
   Quick start with minimal setup required for new applications.
 
+## Tooling
+
+| Tool | Extras |
+| --- | --- |
+| ✅ `oxlint` | |
+| ✅ `oxfmt` | |
+| ✅ `Rolldown` | with `tsdown` |
+| ✅ `TypeScript` | |
+| ✅ `VitePress` | |
+| ✅ `TypeDoc` | |
+| ✅ `GitHub Actions` | |
+| ✅ `release-please` | |
+| ✅ `commitlint` | |
+| ✅ `lint-staged` | |
+| ✅ `husky` | |
+| ✅ `Vitest` | Coverage support |
+
 ## License
 
 The MIT License (MIT) - Please have a look at the [LICENSE file](./LICENSE) for more details.
