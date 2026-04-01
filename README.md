@@ -12,7 +12,7 @@ _A project template with a ready-to-use structure._
   Simple configuration lets you start your projects quickly without complex setup.
 
 - **Preconfigured Tooling**\
-  Includes ESLint and TypeScript configs out of the box.
+  Includes Oxlint, Oxfmt, Rolldown, TypeScript and more tooling out of the box.
 
 - **Modular Structure**\
   Organized folder layout for scalable and maintainable projects.
