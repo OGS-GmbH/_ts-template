@@ -6,7 +6,7 @@ _A project template with a ready-to-use structure._
 
 ![Preview](./docs/preview.avif)
 
-<a href="./LICENSE" target="_blank"><img src="https://img.shields.io/github/license/OGS-GmbH/_ts-template?color=0f434e&logo=hackthebox&logoColor=000000&labelColor=ffffff" /></a>
+<a href="./LICENSE" target="_blank"><img alt="license badge" src="https://img.shields.io/github/license/OGS-GmbH/_ts-template?color=0f434e&logo=hackthebox&logoColor=000000&labelColor=ffffff" /></a>
 
 - **Easy to Set Up**\
   Simple configuration lets you start your projects quickly without complex setup.
